@@ -4,6 +4,7 @@
 const TRACKS = [
   { title: "Ecifircas", artist: "Sewerslvt", src: "assets/music/ecifircas.mp3", cover: "assets/music/ecifircas.webp" },
   { title: "Goodbye", artist: "Sewerslvt", src: "assets/music/goodbye.mp3", cover: "assets/music/goodbye.webp" },
+  { title: "FCKD UP MASHUP [Yukari x F-Sulphur PIPITRASH Edit]", artist: "Yukari, F-Sulphur", src: "assets/music/fckdupmashup.mp3", cover: "assets/music/fckdupmashup.webp" },
 ];
 
 const $ = (id) => document.getElementById(id);
